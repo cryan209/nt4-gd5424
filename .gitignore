@@ -1,0 +1,25 @@
+# Proprietary input/output, images, and build artifacts are deliberately excluded.
+*.dll
+*.DLL
+*.sys
+*.SYS
+*.rom
+*.ROM
+*.bin
+*.BIN
+*.img
+*.iso
+*.exe
+*.EXE
+*.o
+*.obj
+*.zip
+*.7z
+*.stock
+*.new
+I386/
+original/
+patched/
+patch-media/
+__pycache__/
+.DS_Store
